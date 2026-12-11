@@ -1,8 +1,16 @@
 # Zab Store 0.2.2: التحديث
 
-**تنزيل التحديث (حوالي 5 MB):** [Zab.Store_0.2.2_x64-update.exe](https://github.com/TiMO-Abod/TiMO/raw/main/zab-store/Zab.Store_0.2.2_x64-update.exe)
+## التنزيل
 
-للمحل الذي عنده البرنامج (0.2.0 أو 0.2.1). يحتاج إنترنت فقط إن لم يجد في الحاسبة مكوّن عرض الشاشات من Microsoft (WebView2)، وهو موجود في كل حاسبة ثبّتت البرنامج من قبل. ولحاسبة جديدة بلا إنترنت يُطلب المثبِّت الكامل من البائع.
+| الملف | لمن | الحجم |
+|---|---|---|
+| **[Zab.Store_0.2.2_x64-update.exe](https://pub-cdb288f56abe4a7bba8eb2031d1eb37c.r2.dev/download/0.2.2/Zab.Store_0.2.2_x64-update.exe)** | **محل عنده البرنامج** (0.2.0 أو 0.2.1). هذا هو التحديث | حوالي 5 MB |
+| [Zab.Store_0.2.2_x64-setup.exe](https://pub-cdb288f56abe4a7bba8eb2031d1eb37c.r2.dev/download/0.2.2/Zab.Store_0.2.2_x64-setup.exe) | حاسبة جديدة، أو حاسبة بلا إنترنت | حوالي 288 MB |
+| [Zab-Store-Update.pdf](https://pub-cdb288f56abe4a7bba8eb2031d1eb37c.r2.dev/download/0.2.2/Zab-Store-Update.pdf) | صفحة واحدة تشرح خطوات التحديث | — |
+
+ملف التحديث يحتاج إنترنت فقط إن لم يجد في الحاسبة مكوّن عرض الشاشات من Microsoft (WebView2)، وهو موجود في كل حاسبة ثبّتت البرنامج من قبل.
+
+ملف التحديث وصفحة التحديث موجودان أيضًا في هذا المجلد على GitHub.
 
 ## خطوات التحديث
 
@@ -33,4 +41,4 @@
 
 ## التحقق من الملفات (اختياري)
 
-البصمات في [`SHA256SUMS.txt`](SHA256SUMS.txt).
+البصمات في [`SHA256SUMS.txt`](https://pub-cdb288f56abe4a7bba8eb2031d1eb37c.r2.dev/download/0.2.2/SHA256SUMS.txt) (للملفات الثلاثة)، و[`SHA256SUMS.txt`](SHA256SUMS.txt) في هذا المجلد.
