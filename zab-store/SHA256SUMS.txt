@@ -1,2 +1,2 @@
-14e5c800765b3778cc9178da31aeea017858c8c10c070aa95b349a4e1f584d33  Zab.Store_0.2.2_x64-update.exe
-787743ef976ab156099507d14a6f2dcd3b0aa907d4c68dc7c4fc528b82a99afd  Zab-Store-Update.pdf
+df34b036dd968e710ce550240f914e58f0dea916714891b1fecf657b4515b77e  Zab.Store_0.2.3_x64-update.exe
+8415e1aa0ad508fa2bc017d53a04fe7f5cac0ee70ab0a5bd07f78ba3b452ff4e  Zab-Store-Update.pdf
